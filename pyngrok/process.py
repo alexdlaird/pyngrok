@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2018-2025 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 import atexit
 import ctypes

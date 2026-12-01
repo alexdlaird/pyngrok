@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2018-2026 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 import asyncio
 from typing import Any, Dict, List, Optional, Tuple, Union

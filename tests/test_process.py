@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2018-2024 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 import os
 import platform
