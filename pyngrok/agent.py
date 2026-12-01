@@ -1,7 +1,6 @@
 #!/usr/bin/env python
 
-__copyright__ = "Copyright (c) 2018-2025 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 import logging
 from typing import Any, Dict, List, Optional

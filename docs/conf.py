@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2018-2025 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 import datetime
 import os
@@ -22,7 +21,7 @@ project = "pyngrok"
 description = ("The complete ngrok agent for Python, with programmatic tunnels for ingress, inspection, webhooks, demos, and APIs. "
                "It downloads and manages the agent for you.")
 github_url = "https://github.com/alexdlaird/pyngrok"
-copyright = f"2018-{datetime.date.today().year}, Alex Laird"
+copyright = f"{datetime.date.today().year}, Alex Laird"
 author = "Alex Laird"
 
 # The short X.Y version
