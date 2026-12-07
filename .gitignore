@@ -5,7 +5,7 @@
 *.log
 *.pytest_cache
 *.mypy_cache
-venv
+.venv
 dist/
 MANIFEST
 *.egg-info

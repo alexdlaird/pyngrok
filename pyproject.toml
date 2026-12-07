@@ -84,7 +84,7 @@ version = { attr = "pyngrok.__version__" }
 [tool.pytest.ini_options]
 junit_family = "legacy"
 addopts = [
-    "--ignore=venv",
+    "--ignore=.venv",
     "--ignore=pyngrok-example-flask",
     "--durations=0",
     "--durations-min=2",
@@ -93,7 +93,7 @@ addopts = [
 
 [tool.coverage.run]
 omit = [
-    "venv/**",
+    ".venv/**",
     "scripts/**",
     "pyngrok-example-flask/**",
     "*/tests/**"
@@ -125,4 +125,4 @@ strict = true
 [tool.flake8]
 max-line-length = 119
 statistics = true
-exclude = "docs/*,venv/*,build/*,dist/*,.egg-info/*,pyngrok-example-flask/*"
+exclude = "docs/*,.venv/*,build/*,dist/*,.egg-info/*,pyngrok-example-flask/*"

@@ -2,7 +2,7 @@
 
 SHELL := /usr/bin/env bash
 PYTHON_BIN ?= python
-PROJECT_VENV ?= venv
+PROJECT_VENV ?= .venv
 
 all: local check test
 
@@ -79,7 +79,7 @@ test-downstream:
 	@( \
 		git clone https://github.com/alexdlaird/pyngrok-example-flask.git; \
 		( make -C pyngrok-example-flask install ) || exit $$?; \
-		source pyngrok-example-flask/venv/bin/activate; \
+		source pyngrok-example-flask/.venv/bin/activate; \
 		( make local ) || exit $$?; \
 		cd pyngrok-example-flask && pytest -v && cd ..; \
 	)
