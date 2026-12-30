@@ -1,6 +1,6 @@
-name: Retry
+name: Check Runners
 
-run-name: Retry ${{ github.event.workflow_run.name }}
+run-name: Check Runners for ${{ github.event.workflow_run.name }}
 
 on:
   workflow_run:
@@ -8,7 +8,7 @@ on:
     types: [ completed ]
 
 jobs:
-  retry:
+  check:
     uses: alexdlaird/.github/.github/workflows/retry-unacquired.yml@main
     permissions:
       actions: write
